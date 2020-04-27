@@ -1,0 +1,1 @@
+sudo locale-gen uk_UA
