@@ -3,6 +3,7 @@ Ubuntu
 *  sudo locale-gen uk_UA
 *  sudo locale-gen sv_SE 
 *  sudo locale-gen nb_NO
+*  sudo locale-gen it_IT
 
 
 if you use apache 
