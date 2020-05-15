@@ -4,6 +4,8 @@ Ubuntu
 *  sudo locale-gen sv_SE 
 *  sudo locale-gen nb_NO
 *  sudo locale-gen it_IT
+*  sudo locale-gen tr_TR.UTF-8
+
 
 
 if you use apache 
